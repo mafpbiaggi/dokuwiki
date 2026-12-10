@@ -1,16 +1,6 @@
-# v1.2.1
+# v1.2.2
 
 ## Corrigido
-- Correção dos CVE-2026-109618 (CVSS 9.2) e CVE-2026-109619 (CVSS 9.2)
-  - GHSA-w8hw-w9fx-j79w, GHSA-6wmf-4rv5-p3rp (Avoid state corruption via bailout).
-  - https://www.php.net/ChangeLog-8.php#8.2.35
-
-# v1.2.0
-
-## Adicionado
-- Documentação sobre workflows do GitHub Actions em `docs/Workflows.md`
-- Seção "Workflows" no README.md explicando o pipeline de CI/CD
-- Seção "Relação com o repositório dokuwiki-iac" no README.md
-
-## Alterado
-- Atualização dos badges do GitHub Actions para v1.2.0
+- Correção de segurança de XSS
+  - (https://github.com/dokuwiki/dokuwiki/issues/4848)
+ 
