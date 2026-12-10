@@ -1,6 +1,8 @@
-# v1.2.2
+# v1.2.3
 
-## Corrigido
-- Correção de segurança de XSS
-  - (https://github.com/dokuwiki/dokuwiki/issues/4848)
+## Alterado
+- Versão do PHP de 8.2.35 para 8.5.13
+- Estrutura do Dockerfile com multi-stage
+- Workflows: Scan
+  - Parâmetro exit-code do Trivy alterado de "0" para "1". O workflow falhará quando detectar vulnerabilidades CRITICAL e HIGH
  
