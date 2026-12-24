@@ -1,8 +1,8 @@
-# v1.2.3
+# v1.2.4
 
 ## Alterado
-- Versão do PHP de 8.2.35 para 8.5.13
-- Estrutura do Dockerfile com multi-stage
-- Workflows: Scan
-  - Parâmetro exit-code do Trivy alterado de "0" para "1". O workflow falhará quando detectar vulnerabilidades CRITICAL e HIGH
- 
+- Versão do PHP de 8.5.13 para 8.5.14
+- Configurações `post_max_size` de 8M para 128M e `upload_max_filesize` de 2M para 128M evitando impedimentos para instalação manual de extensões
+
+## Adicionado
+- Composer na versão 2.8 para permitir instalação de alguns plugins e templates
